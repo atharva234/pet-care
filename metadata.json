@@ -1,0 +1,6 @@
+{
+  "name": "CozyPaws Hero Section",
+  "description": "A single-page, viewport-height hero section for CozyPaws pet store with rich layouts, responsiveness, and fluid typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
